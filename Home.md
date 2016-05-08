@@ -40,9 +40,11 @@ using only compass and straightedge construction and I decided to take that as a
 was about a decade before [Wikipedia](http://en.wikipedia.org/) or [Google](http://www.google.com)
 existed ... so it wasn't as easy to just look something like that up).
 
-For a few days I kept a pad of paper, a protractor ![compass & straightedge](http://whistleralley.com/euclid.gif)
-with me at work and did brainstorming during breakfast, lunch, coffee breaks and dinner.
-(My co-workers though I was nuts; but that was only one example they could cite).
+[compass & straightedge](http://whistleralley.com/euclid.gif)
+
+For a few days I kept a pad of paper, a protractor and a ruler with me at work and did
+brainstorming during breakfast, lunch, coffee breaks and dinner. (My co-workers thought I was nuts;
+but that was far from the sole quirk they could point to for evidence of that).
 
 Eventually I came up with something like these images.
 
