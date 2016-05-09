@@ -1,6 +1,15 @@
 Welcome to the PythyTurtle wiki!
+================================
 
+
+Example 1: Three-to-one ratio:
+------------------------------
 [[img/pythagorean_diagram1.png]]
+
+
+Example 2: one-to-one ratio:
+----------------------------
+[[img/pythagorean_diagram2.png]]
 
 I started PythyTurtle program for a couple of reasons.  I have been working my way through
 the [FreeCodeCamp](https://www.freecodecamp.com/) self-paced tutorials. Around "Challenge 136"
@@ -25,7 +34,6 @@ graphics libraries such as [Turtle Wax](https://github.com/davebalmer/turtlewax)
 [Single Page Application](https://en.wikipedia.org/wiki/Single-page_application) that functions as a tutorial
 for walking a student through the proof (including, the necessary [compass and straightedge construction techniques](https://en.wikipedia.org/wiki/Compass-and-straightedge_construction)).
 
-[[img/pythagorean_diagram2.png]]
 
 Why the Pythagorean Theorem
 ===========================
