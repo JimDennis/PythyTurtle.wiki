@@ -18,7 +18,7 @@ with a mixture of graphics and code as well as text.  I have also been, occasion
 with the Khan Academy Computer Programming materials like this [slice of pizza](https://www.khanacademy.org/computer-programming/spin-off-of-project-whats-for-dinner/5494659365863424).  Also I came across the [Python Turtle/Tk](https://docs.python.org/2/library/turtle.html) package a few months ago, right there in Python's copious standard libraries.
 
 So I decided to play with this Turtle/Tk package and draw a non-trivial image.  The images here are results
-of the function I from from the %save (history) of that interactive [iPython](https://ipython.org/) session.
+of the function I created using the %save (history) of that interactive [iPython](https://ipython.org/) session.
 
 Additionally I sometimes mentor others in Python programming.  Beyond the code (which is actually pretty
 trivial) this repository can give examples of using GitHub, tracking and resolving bugs and enhancement
@@ -58,8 +58,8 @@ Eventually I came up with something like these images.
 
 The one square with the thick black border was close and it came to me in a flash of inspiration
 that it led directly to the adjacent half of the square (shown here with the thick red border). 
-Once you complate that (red-bordered) squared the image is complete and the proof is merely a matter
-of reasoning.  Taking away all the triangles from each (enclosing) square only leased the shaded
+Once you complete that (red-bordered) squared the image is complete and the proof is merely a matter
+of reasoning.  Taking away all the triangles from each (enclosing) square only leaves the shaded
 (smaller) squares ... the pink ones on the one side (labeled "a" and "b") and the lavender ("c") on
 the other.  Because the two enclosing squares are of identical size and all of the triangles are
 identical (by virtue of their construction) then the remaining shaded and labeled squares in the one
@@ -78,7 +78,7 @@ It's important to know, and to be able to show, that these (enclosing) squares a
 don't just "look" like they're the same size.  The are guaranteed to be the same size by the means
 of construction ... by using specific techniques to extend existing line segments, draw arcs with a 
 compass, find intersections of those arcs (points), draw lines through pairs of points, and to
-build perpenducular lines from a given line at an arbitary point (or other intersection).
+build perpendicular lines from a given line at an arbitrary point (or other intersection).
 
 These images are just a representation of what result that possible to derive from a series
 of such operations, starting with just one of these right triangles.
